@@ -2,6 +2,8 @@
 
 Predict the energy used by household appliances in the next 10-minute interval (Wh) from indoor temperature and humidity, outdoor weather, time of day and recent energy use. The data come from one low-energy house in Belgium, recorded every 10 minutes for four and a half months.
 
+**Live demo:** [household-energy-prediction.streamlit.app](https://household-energy-prediction.streamlit.app)
+
 This INT234 Predictive Analysis project compares Linear Regression, Ridge, Random Forest, Gradient Boosting and XGBoost with a naive "previous value" baseline. The practical questions are whether sensor and calendar data improve on simply repeating the last reading, and which conditions drive consumption.
 
 ## Run the project
