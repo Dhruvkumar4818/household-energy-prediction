@@ -46,7 +46,7 @@ def build_features(data):
     fractional_hour = stamp.dt.hour + stamp.dt.minute / 60
 
     frame["hour"] = stamp.dt.hour
-    frame["day_of_week"] = stamp.dt.dayofweek
+    frame["day_of_week"] = stamp.dt.day_of_week
     frame["is_weekend"] = (frame["day_of_week"] >= 5).astype(int)
     frame["month"] = stamp.dt.month
     frame["hour_sin"] = np.sin(2 * np.pi * fractional_hour / 24)

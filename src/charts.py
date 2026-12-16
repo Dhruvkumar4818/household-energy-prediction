@@ -65,7 +65,7 @@ def plot_target_distribution(data, folder):
 
 
 def plot_time_patterns(data, folder):
-    frame = data.assign(hour=data[TIME].dt.hour, day=data[TIME].dt.dayofweek)
+    frame = data.assign(hour=data[TIME].dt.hour, day=data[TIME].dt.day_of_week)
     frame["weekend"] = frame["day"] >= 5
     by_hour = frame.groupby(["weekend", "hour"])[TARGET].mean().unstack(0)
 
