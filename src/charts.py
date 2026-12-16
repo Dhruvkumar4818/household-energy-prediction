@@ -141,7 +141,7 @@ def plot_time_split(training, test, folder):
     for rows, label, color in [(training, "Training", BLUE), (test, "Test", ORANGE)]:
         daily = rows.set_index(TIME)[TARGET].resample("D").mean().dropna()
         axis.plot(daily.index, daily, color=color, lw=1.6)
-        axis.annotate(f"{label}\n{rows[TIME].min():%d %b} – {rows[TIME].max():%d %b}",
+        axis.annotate(f"{label}\n{rows[TIME].min():%d %b %H:%M} – {rows[TIME].max():%d %b %H:%M}",
                       (daily.index[len(daily) // 2], daily.max()), xytext=(0, 6),
                       textcoords="offset points", ha="center", fontsize=8, color=TEXT)
     axis.axvline(test[TIME].min(), color=TEXT, lw=1, ls="--")
